@@ -2,6 +2,8 @@
 
 **🌐 Live demo: https://kanishkpatel0206.github.io/kens-robolabs/**
 
+![The robot calculator: joints on the left, a 3D arm in the middle, settings on the right](docs/screenshot.jpg)
+
 Ken’s RoboLabs is a browser-based manipulator-robotics studio built around Craig-style **Modified Denavit–Hartenberg** parameters. It pairs a colour-coded editable MDH table and tool frame with a real 3D workcell (prismatic rails, floor and collision checking), 16 teaching robots plus **six premade 3D arms**, forward and inverse kinematics, an analytic Jacobian, trajectories, workspace analysis, full dynamics, **URDF import/export**, an in-browser **ROS 2 Lab**, and report-ready exports. It runs entirely in the browser; nothing is uploaded.
 
 It is designed as a **learning tool**: every number stays visible, every solver reports why it failed, and the export turns the robot on screen into a worked derivation for a lab report.
